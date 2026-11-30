@@ -94,3 +94,4 @@ This is a backend foundation, not yet a complete production commerce system:
 Before handling real customers, implement authentication, role-based admin access, verified payment webhooks, order status transitions, cancellation/refund handling, rate limiting, audit logs, monitoring, automated tests, backups, privacy/terms review and deployment secrets. Never commit `.env` or production credentials.
 >>>>>>> 19b11c3 (first commit)
 # NEXORA
+# NEXORA-project
